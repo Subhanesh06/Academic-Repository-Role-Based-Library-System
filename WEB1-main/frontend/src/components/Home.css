@@ -1,0 +1,53 @@
+.base{
+    background-image: url("/images/img-home.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+}
+.square{
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 100px;
+    width: 85%;
+    height: 80vh;
+    border: 2px solid hsl(212, 100%, 65%);
+    border-radius: 5px;
+    background-color: transparent;
+    
+    
+}
+.pad::-webkit-scrollbar{
+    width: 1em;
+}
+.pad::-webkit-scrollbar-track{
+    background: hsl(212, 100%, 65%);
+  border-radius: 100vw;
+  margin-block: 0.5em;
+    
+}
+.pad::-webkit-scrollbar-thumb{
+    background: hsl(212, 100%, 45%);
+  border: 0.25em solid hsl(212, 100%, 85%);
+  border-radius: 100vw;
+}
+.pad::-webkit-scrollbar-thumb:hover{
+    background: hsl(212, 100%, 25%);
+}
+.search{
+    background-color: transparent;
+    display: flex;
+    justify-content: space-around;
+}
+.textbox{
+    font-size: 1em;
+}
+.pad{
+    flex-grow: 1;
+    
+    padding-top: 10px;
+    overflow: scroll;
+}
